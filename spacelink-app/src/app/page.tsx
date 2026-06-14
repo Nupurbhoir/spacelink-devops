@@ -52,7 +52,7 @@ export default function Home() {
       
       {/* Header Section */}
       <div className="text-center w-full">
-        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500 mb-4">
+        <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-4">
           Orbital Telemetry Stream
         </h1>
         <p className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">

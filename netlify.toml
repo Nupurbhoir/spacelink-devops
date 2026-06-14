@@ -1,0 +1,3 @@
+[build]
+  base = "spacelink-app"
+  command = "npm run build"
